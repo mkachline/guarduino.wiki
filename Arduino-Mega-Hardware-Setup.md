@@ -8,7 +8,8 @@
 
 
 # Wiring Diagram
-Unless otherwise mentioned, EVERY pin should be "tied down" to ground.
-Unless otherwise mentioned, EVERY + pin should be +5v
-Unless otherwise mentioned, EVERY resistor will be a 47k Ohm resistor
+* Start simple, and build from there.
+* Unless otherwise mentioned, EVERY pin should be "tied down" to ground.
+* Unless otherwise mentioned, EVERY + pin should be +5v
+* Unless otherwise mentioned, EVERY resistor will be a 47k Ohm resistor
 
