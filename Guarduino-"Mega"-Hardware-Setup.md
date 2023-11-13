@@ -1,5 +1,5 @@
 # Recommended Hardware
-* Arduino Mega board
+* Arduino Mega (or compatible) board
 * Ethernet shield
 * Breadboard
 * "Project Board" capable of holding your breadboard and arduino.
@@ -9,13 +9,13 @@
 * Decent pair of wire strippers
 
 
-# Wiring Basics
-* Use "red" for "+ 5 volts"
+# Wiring Conventions
+* Use "red" for "+5 volts"
 * Use "black" for ground
 * Use "yellow" for "Pin 1"
 * Use "blue" for "Pin 2"
 * Unless otherwise mentioned, EVERY pin should be "pulled down" to ground with a resistor (details further down.)
-* You should never need to plug a "house wire" directly into the arduino. Always "pass through" the breadboard.
+* You should never need to plug an "alarm wire" directly into the arduino. Always "pass through" the breadboard.
 * Unless otherwise mentioned, EVERY resistor will be a 47k Ohm resistor
 
 
