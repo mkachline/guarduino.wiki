@@ -1,6 +1,7 @@
 "Door2" uses a "reed switch" sensor which monitors both "no" and "nc" pins. Door2 devices present in HomeAssistant with one of four status. The intent of this 2 wire sensor is to know FOR SURE that the door is open, or closed, or "something else."
 <br/>
-<img src="https://github.com/mkachline/guarduino/blob/main/images/door2.jpg" alt="drawing" height=180 />
+<a href="https://github.com/mkachline/guarduino/blob/main/images/door2.jpg"><img src="https://github.com/mkachline/guarduino/blob/main/images/door2.jpg" alt="drawing" height=180 /></a>
+
 
 
 `baseSensor allSensors[] = {
