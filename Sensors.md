@@ -29,6 +29,6 @@ Guarduino "sensors" use an entity naming convention which includes the Guarduino
 
 
 # Sensor "No Power" Algorithm
-Guarduino is written such that you can pre-configure pins to be a certain type of sensor. If guarduino observers a "no power" condition for that sensor, guarduino simply does not send data about that sensor to MQTT. This gives us two advantages
+Guarduino is written such that you can pre-configure pins to be a certain type of sensor. If guarduino observes a "no power" condition for that sensor, guarduino simply does not send data about that sensor to MQTT. This gives us two advantages...
 1. You can pre-configure your Guarduino pins ahead of time, and then just "plug in" sensors as time progresses. Once you plug in new sensors, those will "just show up" in HomeAssistant.
-1. If a sensor loses power, HomeAssistant will eventually notice this condition, and mark the entity as "unavailable".
+1. If a sensor loses power, HomeAssistant will notice this condition, and mark the entity as "unavailable".
