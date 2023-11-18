@@ -4,8 +4,7 @@ Some basic notes about setting up network connectivity for Guarduino.
 # Guarduino Networking
 * Guarduino uses the standard Arduino "Ethernet" library.
 * Guarduino discovers it's IP address via DHCP.
-* Guarduino only "sends", it does not listen on any port.
-* You should specify a MAC address before you compile your guardino.
+* You may need/want to set a different MAC address in guarduino.ino before you compile your guardino.
 * Ideally, in your DHCP server, you've setup a static DHCP lease for your Guarduino's MAC address.
 * Guarduino will report it's IP address as part of the "Device details" in HomeAssistant.
 
