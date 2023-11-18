@@ -7,7 +7,7 @@ Some basic notes about setting up network connectivity for Guarduino.
 * If you plan to use multiple guarduinos on the same network, you may need to set a different MAC address in guarduino.ino.
 * Ideally, in your DHCP server, you've setup a static DHCP lease for your Guarduino's MAC address.
 * Guarduino will report it's IP address as part of the "Device details" in HomeAssistant.
-* Guarduino has no remote "control", "monitor" or "status" capabilities.
+* Guarduino has no "remote control" capabilities.
 
 
 ## Mosquitto aka "MQTT" Networking
