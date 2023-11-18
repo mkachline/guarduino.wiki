@@ -21,5 +21,5 @@ You will start with an Arduino "Mega", and a breadboard. If you're using this fo
 
 ## "Pulling Down" Sensors
 This process ensures that the pin will always read 0 UNLESS a sufficiently strong current is passed through. Without "pull downs", you will get random readings.
-</br>
+<br/>
 <img src="https://github.com/mkachline/guarduino/blob/main/images/pulldowns.jpg" alt="drawing" height=320 />
