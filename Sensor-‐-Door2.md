@@ -2,8 +2,11 @@
 <br/>
 <a href="https://github.com/mkachline/guarduino/blob/main/images/door2.jpg"><img src="https://github.com/mkachline/guarduino/blob/main/images/door2.jpg" alt="drawing" height=180 /></a>
 
+## Notes
+* "door2" and "window2" use the same code, just different icons.
+* Detecting door and window events is quite quick. See notes regarding Guarduino polling intervals.
 
-
+## Relevant Code
 `baseSensor allSensors[] = {
       /* ... */
       {door2, 22, 23},
