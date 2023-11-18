@@ -1,11 +1,9 @@
-"Window2" uses a "reed switch" sensor which monitors both "no" and "nc" pins. Window2 devices present in HomeAssistant with one of four status. The intent of this 2 wire sensor is to know FOR SURE that the window is open, or closed, or "something else."
+"Motion2" is intended for simple "motion detection" devices which provide a "on / off" data output to them. Typical examples would be "PIR" motion sensors, "microwave" sensors, or even "laser detection" sensors.<br/>
+The intent of these guarduino sensors is to measure both the status of "motion / nomotion" as well as verify that the sensor device has power. It is important when you wire these devices up, that you make every effort to connect the pin2 (blue wire) to the motion sensor's "vcc in" or (if available) motion sensor's "vcc out" pin.
 <br/>
 
 
 ## Notes
-* This sensor can be used for devices such as PIR and Microwave sensors.
-* Depending on your motion sensing hardware, your pin2 (blue) wire may need to be combined with your power (red) pin. If you do this, please connect the two at the sensor itself for better accuracy.
-* If your motion sensor provides both a "data" pin AND a "power out" or "3v out" pin, use that for pin2.
 * Guarduino provides a "motion2_laser" sensortype, which differs only in icons used.
 
 
