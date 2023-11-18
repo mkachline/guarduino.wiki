@@ -4,6 +4,7 @@
 
 ## Notes
 * "door2" and "window2" use the same code, just different icons.
+* Guarduino also provides a "garagedoor2" sensortype which only differs in the icons used.
 * Detecting door and window events is quite quick. See notes regarding Guarduino polling intervals.
 
 ## Relevant Code
