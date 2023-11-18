@@ -1,5 +1,5 @@
 "Motion2" is intended for simple "motion detection" devices which provide a "on / off" data output to them. Typical examples would be "PIR" motion sensors, "microwave" sensors, or even "laser detection" sensors.<br/>
-The intent of the guarduino motion2,  is to measure both the status of "motion / nomotion" as well as verify that the sensor device has power at all. It is important when you wire these devices up, that you make every effort to connect the pin2 (blue wire) to the motion sensor's "vcc in" or (if available) motion sensor's "vcc out" pin.
+The intent of the guarduino motion2,  is to measure both the status of "motion / quiet" as well as verify that the sensor device has power at all. It is important when you wire these devices up, that you make every effort to connect the pin2 (blue wire) to the motion sensor's "vcc in" or (if available) motion sensor's "vcc out" pin.
 <br/>
 
 
