@@ -20,7 +20,7 @@ Regardless of the sensors you use, you'll always want these tools on hand.
 
 
 ## Guarduino "Sensors" in HomeAssistant
-Guarduino presents itself as a single "device" in HomeAssistant. Each "sensor" which you configure in guarduino will present itself as an "entity" in HomeAssistant which is associated to the Guarduino device.
+Guarduino presents itself as a single "device" in HomeAssistant under the "MQTT" Integration. Each "sensor" which you configure in guarduino will present itself as an "entity" in HomeAssistant which is associated to the Guarduino device.
 <br/>
 Guarduino "sensors" use an entity naming convention which includes the Guarduino mac address, sensor type, and sensor pins-used.
 
