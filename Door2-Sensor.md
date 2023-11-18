@@ -16,7 +16,7 @@
 | -------------  | -----------------------|------------- |------ |
 | mdi:door-open | 5v (high)              | 0v (low)     |       |
 | mdi:door-closed | 0v (low)              | 5v (high)   |       |
-| mdi:alert-circle-outline  | 5v (high)              | 5v (high)   | Check your wiring. |
-| mdi:power-plug-off        | 0v (low)              | 0v (low)   | Is there power anywhere on the reed switch? |
+| mdi:alert-circle-outline  | 5v (high)              | 5v (high)   | Wiring or Pin Setup Issue. |
+| mdi:power-plug-off        | 0v (low)              | 0v (low)   | No Power. |
 
 
