@@ -31,4 +31,4 @@ Guarduino is written such that you can pre-configure pins to be a certain type o
 1. If a sensor loses power, HomeAssistant will notice this condition, and mark the entity as "unavailable".
 
 ## Sensor "Polling Interval"
-Guarduino is written with the intent to "collect data", "detect a change" and only THEN "send data." By doing this, Guarduino can "monitor" for changes in devices on a very fast frequency. If no changes are detected after some "timeout" time, Guarduino sends current status of all known sensors, as well as all known temperatures.
+Guarduino is written with the intent to "collect data", "detect a change" and only THEN "send data." By doing this, Guarduino can "monitor" for changes in devices on a very fast frequency (currently, every 100 ms.) If no changes are detected after a "haertbeat" time (5 seconds), Guarduino sends current status of all known sensors, as well as all known temperatures.
