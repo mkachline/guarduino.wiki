@@ -3,7 +3,7 @@
 <a href="https://github.com/mkachline/guarduino/blob/main/images/window2.jpg"><img src="https://github.com/mkachline/guarduino/blob/main/images/window2.jpg" alt="drawing" height=180 /></a>
 
 ## Notes
-* "Window2" and "Door2" are similar, only differing by icons used.
+* All notes for "Door2" apply to "Window2" sensors.
 
 
 ## Relevant Code
