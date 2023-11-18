@@ -1,3 +1,8 @@
+Hardware will come in three basic forms:
+
+* Arduino and related items.
+* Sensors and Switches
+* Wiring
 
 
 # Recommended Hardware
