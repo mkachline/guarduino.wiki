@@ -1,6 +1,6 @@
 "Window2" uses a "reed switch" sensor which monitors both "no" and "nc" pins. Window2 devices present in HomeAssistant with one of four status. The intent of this 2 wire sensor is to know FOR SURE that the window is open, or closed, or "something else."
 <br/>
-<a href="https://github.com/mkachline/guarduino/blob/main/images/window2.jpg"><img src="https://github.com/mkachline/guarduino/blob/main/images/window2.jpg" alt="drawing" height=180 /></a>
+
 
 ## Notes
 * This sensor can be used for devices such as PIR and Microwave sensors.
