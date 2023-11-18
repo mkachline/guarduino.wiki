@@ -16,7 +16,6 @@ Regardless of the sensors you use, you'll always want these tools on hand.
 * Black wire - Always connects to "ground"
 * Yellow wire - "pin 1".
 * Blue wire - "pin 2".
-* Unless otherwise mentioned, EVERY blue and yellow pin should be "pulled down" to ground with a 47k resistor (details further down.)
 
 
 
