@@ -9,9 +9,9 @@ Guarduino supports reading multiple "ds18x" temperature sensors via the 1-Wire "
 #define ONE_WIRE_GPIO 8  // If you're using Dallas 1-wire "ds18x", define that pin here.
 
 baseSensor allSensors[] = {
-      /* ... */
+
       {reserved, ONE_WIRE_GPIO, -1}, // Pin 8
-      /* ... */
+
 }
 `
 
