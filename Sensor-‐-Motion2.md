@@ -23,6 +23,6 @@ The intent of the guarduino motion2,  is to measure both the status of "motion /
 | mdi:motion-sensor | 5v (high)              | 5v (high)     | Motion detected  |
 | mdi:meditation | 0v (low)              | 5v (high)   | No motion, device has power.  |
 | mdi:alert-circle-outline  | 5v (high)              | 0v (high)   | Pins are probably reversed. |
-| mdi:power-plug-off        | 0v (low)              | 0v (low)   | No Power, or "quiet" and "power sense" is not connected. |
+| mdi:power-plug-off        | 0v (low)              | 0v (low)   | No Power. Or... "quiet" and "power sense" is not connected. |
 
 
