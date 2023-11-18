@@ -1,4 +1,7 @@
+As of initial release, Guarduino only supports a handful of sensors.
+
 # What to buy
+Regardless of the sensors you use, you'll always want these tools on hand.
 * [22/4 Alarm Wire](https://www.amazon.com/dp/B0711KFHD2)
 * [Dupont Wire Crimping Kit](https://www.amazon.com/Crimping-AWG23-14-Self-adjustable-Terminals-Connectors/dp/B08D34JW68/)
 * [Self-Adjusting Wire Strippers](https://www.amazon.com/AmazonBasics-DS-SWP-Self-Adjusting-Wire-Stripper/dp/B07TS6KCXD)
