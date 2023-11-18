@@ -1,4 +1,6 @@
 You will start with an Arduino "Mega", and a breadboard. If you're using this for a home security system, chances are REALLY good you'll want to package everything together in a single "project board" as well.
+<br/>
+<img src="https://github.com/mkachline/guarduino/blob/main/images/guarduino.jpg" alt="drawing" height=320 />
 
 # What to Buy
 * [Arduino "Mega" or equivalent](https://www.amazon.com/dp/B01H4ZLZLQ)
